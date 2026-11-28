@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="152" viewBox="0 0 436 152" fill="none" role="img" aria-label="Spec-Driven &amp; Serverless">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="436" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#FFFDF9"/>
+    </linearGradient>
+    <clipPath id="cc"><rect x="1" y="1" width="434" height="150" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, "Lora", "Times New Roman", serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    @keyframes pd { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.85)} }
+    @keyframes pr { 0%{r:4;opacity:.75} 100%{r:10;opacity:0} }
+    .d { animation: pd 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .r { animation: pr 2.2s ease-out infinite; }
+  </style>
+  <g clip-path="url(#cc)">
+    <rect x="1" y="1" width="434" height="150" rx="14" fill="url(#cbg)"/>
+    <rect x="1" y="1" width="434" height="3.5" fill="#2C6A5F"/>
+  </g>
+  <rect x="1" y="1" width="434" height="150" rx="14" stroke="#E2D9CA" stroke-width="1.2"/>
+  <circle cx="26" cy="28" r="4" fill="#2C6A5F" class="r"/>
+  <circle cx="26" cy="28" r="4" fill="#2C6A5F" class="d"/>
+  <text x="38" y="32" class="mono" font-size="10.5" font-weight="700" fill="#1F4D45">ENGENHARIA + IA</text>
+  <text x="414" y="32" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#5E6B67">EXPLORAR ↓</text>
+
+  <text x="22" y="63" class="serif" font-size="18.5" font-weight="700" fill="#1C2422">Spec-Driven &amp; Serverless</text>
+  <text x="22" y="86" class="sans" font-size="12.5" fill="#5E6B67">Arquitetura hexagonal em Java + Spring Boot, contratos</text>
+  <text x="22" y="104" class="sans" font-size="12.5" fill="#5E6B67">explícitos, ADRs e fluxo assistido por IA com revisão humana.</text>
+
+  <g transform="translate(22, 118)">
+    <rect x="0" y="0" width="150" height="22" rx="6" fill="#CFE3DA"/>
+    <text x="75" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#1F4D45">JAVA · SPRING · PWA</text>
+    <rect x="158" y="0" width="154" height="22" rx="6" fill="#FFFDF9" stroke="#E2D9CA" stroke-width="1"/>
+    <text x="235" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#2F3B38">AWS · SCALE-TO-ZERO</text>
+  </g>
+</svg>
